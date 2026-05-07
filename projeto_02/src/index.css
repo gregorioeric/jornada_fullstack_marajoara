@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(55, 55, 55);
+  color: rgb(255, 255, 255);
+  font-family: cursive;
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+  padding: 3rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+.menu ul {
+  display: flex;
+}
+
+.menu ul li a {
+  display: flex;
+  color: rgb(18, 153, 181);
+  background: rgb(201, 201, 201);
+  padding: 0.5rem 1rem;
+  transition: all 350ms ease-in-out;
+}
+
+.menu ul li a:hover {
+  background: rgb(18, 153, 181);
+  color: rgb(55, 55, 55);
+}
+
+/**************************************************
+  Criando estilo do form, input e button
+***************************************************/
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.form form {
+  width: 40%;
+}
+
+.form-group {
+  background: rgb(255, 255, 255);
+  backdrop-filter: blur(0.5rem);
+  border-radius: 0.5rem;
+  box-shadow: 0 0 10px 2px rgb(0, 0, 0);
+  padding: 1rem 2rem;
+  color: rgb(0, 0, 0);
+}
+
+.form-group h1 {
+  text-align: center;
+}
+
+.input-group {
+  position: relative;
+  padding: 2rem 0 0 0;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 0.13rem solid rgb(0, 0, 0);
+  outline: none;
+  font-size: 1.4rem;
+  padding: 0.5rem 1rem;
+  background: transparent;
+  transition: all 350ms ease-in-out;
+}
+
+.input-group label {
+  position: absolute;
+  top: 70%;
+  left: 20px;
+  transform: translateY(-50%);
+  font-size: 1.4rem;
+  pointer-events: none;
+  transition: all 350ms ease-in-out;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: 20%;
+  font-size: 1rem;
+}
+
+/**************************
+  Estilo do button
+****************************/
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.btn button {
+  width: 100%;
+  border: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 0.5rem 0;
+  border-radius: 0.4rem;
+}
+
+.primary {
+  background: rgb(0, 129, 204);
+}
