@@ -3,6 +3,7 @@ import Button from "./Button";
 import Input from "./Input";
 
 const Form = () => {
+  const [message, setMessage] = useState("");
   const [formData, setFormData] = useState({
     user_name: "",
     user_email: "",
@@ -12,6 +13,10 @@ const Form = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+
+    if (formData.confirm_password !== formData.user_password) {
+      return setMessage("Senhas são diferentes!");
+    }
 
     const { confirm_password, ...newFormData } = formData;
   };
@@ -29,9 +34,16 @@ const Form = () => {
               label="Nome Completo"
             />
             <Input type="text" name="user_email" id="email" label="Email" />
-            <Input type="text" name="user_password" id="senha" label="Senha" />
             <Input
               type="text"
+              message={message}
+              name="user_password"
+              id="senha"
+              label="Senha"
+            />
+            <Input
+              type="text"
+              message={message}
               name="confirm_password"
               id="confirmar_senha"
               label="Confirmar Senha"
